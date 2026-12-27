@@ -63,7 +63,7 @@ tests/game.test.js  Automated regression tests
 vercel.json         Vite build and deploy configuration
 ```
 
-The renderer uses a bounded canvas DPR, cached procedural nebula texture, capped particles, capped asteroids and enemy projectiles, and requestAnimationFrame with delta clamping. The simulation is decoupled from its renderer and audio so mechanics can be tested directly. Browser frame rates depend on device capabilities.
+The renderer uses a bounded canvas DPR, cached procedural nebula, ringed planet and vignette textures, adaptive render resolution, fixed maximum simulation substeps, capped particles, capped asteroids and enemy projectiles, and requestAnimationFrame with bounded delta and simulation substeps. The simulation is decoupled from its renderer and audio so mechanics can be tested directly. Browser frame rates depend on device capabilities.
 
 ## Vercel
 
